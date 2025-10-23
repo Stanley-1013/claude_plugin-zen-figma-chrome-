@@ -1,0 +1,19 @@
+{
+  "name": "essential-mcp-bundle",
+  "version": "1.0.0",
+  "description": "Essential MCP servers bundle: Zen AI workflow tools, Figma Developer integration, and Chrome DevTools automation",
+  "author": {
+    "name": "Han",
+    "email": "han@aicard.dev"
+  },
+  "keywords": [
+    "mcp",
+    "zen",
+    "figma",
+    "chrome-devtools",
+    "ai-development",
+    "automation"
+  ],
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}
